@@ -45,7 +45,13 @@ const developments = [
         "area": "179.91",
         "price": 2100000
       }
-    ]
+    ],
+    "features": "Piscina, academia e salão de eventos",
+    "book": "LEGACY Residence.pdf",
+    "imagePage": 1,
+    "addressPage": 3,
+    "note": null,
+    "date": "28/10/2026"
   },
   {
     "key": "beaumont-santa-monica",
@@ -143,7 +149,13 @@ const developments = [
         "area": "107.76",
         "price": 995000
       }
-    ]
+    ],
+    "features": "Plantas com varanda gourmet",
+    "book": "Beaumont Santa Mônica book.pdf",
+    "imagePage": 3,
+    "addressPage": 21,
+    "note": null,
+    "date": "28/10/2026"
   },
   {
     "key": "caribe",
@@ -171,7 +183,13 @@ const developments = [
         "area": "236.85",
         "price": 2865500
       }
-    ]
+    ],
+    "features": "Salão de festas, bicicletário e espaço gourmet",
+    "book": "Cariby Book.pdf",
+    "imagePage": 1,
+    "addressPage": null,
+    "note": "O número do endereço vem da página da Construtora Pacheco.",
+    "date": "02/10/2026"
   },
   {
     "key": "antares",
@@ -274,7 +292,13 @@ const developments = [
         "area": "103.66",
         "price": 875000
       }
-    ]
+    ],
+    "features": "Piscina, sauna e academia",
+    "book": "Antares book.pdf",
+    "imagePage": 4,
+    "addressPage": 6,
+    "note": "O book apresenta a região como Jardim Finotti.",
+    "date": "02/10/2026"
   },
   {
     "key": "isaac",
@@ -322,7 +346,13 @@ const developments = [
         "area": "216.23",
         "price": 1947000
       }
-    ]
+    ],
+    "features": "Coworking, espaço fitness e espaço kids",
+    "book": "Isaac 321 book.pdf",
+    "imagePage": 3,
+    "addressPage": 4,
+    "note": "O book apresenta a região como Finotti.",
+    "date": "26/10/2026"
   },
   {
     "key": "beaumont-finotti",
@@ -345,6 +375,12 @@ const developments = [
         "area": "97.09",
         "price": 790000
       }
-    ]
+    ],
+    "features": "Apartamentos com varanda gourmet",
+    "book": "Beaumont Finotti book.pdf",
+    "imagePage": 1,
+    "addressPage": null,
+    "note": "O book e o cadastro da filial identificam a via como avenida. A tabela usa Rua José Paes de Almeida.",
+    "date": "28/10/2026"
   }
 ];

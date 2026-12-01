@@ -7,40 +7,63 @@ const decimal = new Intl.NumberFormat("pt-BR", {
 const list = document.querySelector("#developments");
 const dialog = document.querySelector("#unit-dialog");
 const gallery = document.querySelector("#gallery");
+const assetVersion = "?v=20261201-3";
 
-function renderDevelopment(development) {
-  return `
-    <section class="development" aria-labelledby="heading-${development.key}">
-      <h2 id="heading-${development.key}">${development.name}</h2>
-      <ul class="unit-list">
-        ${development.units.map(unit => `
-          <li class="unit-row">
-            <div class="identity">
-              <strong>Unidade ${unit.unit}</strong>
-              <span>${decimal.format(Number(unit.area))} m²</span>
-            </div>
-            <span class="price">${currency.format(unit.price)}</span>
-            <button type="button" class="unit-action" data-development="${development.key}" data-unit="${unit.unit}"
-              aria-label="Ver unidade ${unit.unit}, ${development.name}">Ver unidade</button>
-          </li>`).join("")}
-      </ul>
-    </section>`;
+function mapLink(development) {
+  const address = [development.address, development.neighborhood, "Uberlândia, MG"].join(", ");
+  return "https://www.google.com/maps/search/?api=1&query=" + encodeURIComponent(address);
 }
 
-function openUnit(development, unit) {
+function renderDevelopment(development) {
+  const [photo] = development.photos[0];
+  const count = development.units.length;
+  const unitLabel = count === 1 ? "unidade" : "unidades";
+  const addressPage = development.addressPage ? " e endereço na p. " + development.addressPage : "";
+  return `
+    <article class="development" aria-labelledby="heading-${development.key}">
+      <img class="cover cover-${development.key}" src="${photo}${assetVersion}" alt="Fachada do ${development.name}" decoding="async">
+      <div class="card-content">
+        <p class="eyebrow">${development.neighborhood}</p>
+        <h2 id="heading-${development.key}">${development.name}</h2>
+        <p class="address">${development.address}</p>
+        <p class="features">${development.features}</p>
+        <div class="card-bottom">
+          <p class="count">${count} ${unitLabel} do 6º andar em diante</p>
+          <div class="actions">
+            <button type="button" class="button" data-development="${development.key}" aria-haspopup="dialog">Ver unidades</button>
+            <a class="text-link" href="${mapLink(development)}" target="_blank" rel="noopener">Ver no Google Maps</a>
+          </div>
+          <details>
+            <summary>Fontes do empreendimento</summary>
+            <p>${development.book} · imagem na p. ${development.imagePage}${addressPage}.</p>
+            ${development.note ? `<p>${development.note}</p>` : ""}
+          </details>
+        </div>
+      </div>
+    </article>`;
+}
+
+function openDevelopment(development) {
   document.querySelector("#dialog-title").textContent = development.name;
-  document.querySelector("#dialog-unit").textContent = "Unidade " + unit;
+  document.querySelector("#dialog-neighborhood").textContent = development.neighborhood + " · 6º andar em diante";
+  document.querySelector("#reference").textContent =
+    "Referência de " + development.date + ". Confirme preço e disponibilidade com a construtora.";
+  document.querySelector("#available").innerHTML = development.units.map(unit => `
+    <li class="unit">
+      <h4>Unidade ${unit.unit}</h4>
+      <span class="area">${decimal.format(Number(unit.area))} m² internos</span>
+      <strong class="price">${currency.format(unit.price)}</strong>
+    </li>`).join("");
+  document.querySelector("#address").textContent =
+    development.address + " · " + development.neighborhood + " · Uberlândia, MG";
+  document.querySelector("#map").href = mapLink(development);
   gallery.innerHTML = development.photos.map(([path, label]) => `
     <figure>
-      <img src="${path}?v=20261201-2" alt="${label} — ${development.name}" decoding="async">
+      <img src="${path}${assetVersion}" alt="${label} — ${development.name}" loading="lazy" decoding="async">
       <figcaption>${label}</figcaption>
     </figure>`).join("");
-  const address = development.address + " · " + development.neighborhood + " · Uberlândia, MG";
-  document.querySelector("#address").textContent = address;
-  const query = [development.address, development.neighborhood, "Uberlândia, MG"].join(", ");
-  document.querySelector("#map").href = "https://www.google.com/maps/search/?api=1&query=" + encodeURIComponent(query);
-  dialog.scrollTop = 0;
   dialog.showModal();
+  dialog.scrollTop = 0;
 }
 
 list.innerHTML = [...developments]
@@ -48,8 +71,7 @@ list.innerHTML = [...developments]
   .map(renderDevelopment).join("");
 
 list.addEventListener("click", event => {
-  const button = event.target.closest("[data-unit]");
+  const button = event.target.closest("[data-development]");
   if (!button) return;
-  const development = developments.find(item => item.key === button.dataset.development);
-  openUnit(development, button.dataset.unit);
+  openDevelopment(developments.find(item => item.key === button.dataset.development));
 });
