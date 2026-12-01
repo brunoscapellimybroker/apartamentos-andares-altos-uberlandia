@@ -93,7 +93,8 @@ const developments = [
     "imagePage": 1,
     "addressPage": 3,
     "note": null,
-    "date": "28/10/2026"
+    "date": "28/10/2026",
+    "leisure": "Piscina e deck, academia equipada, salão de eventos com espaço pizza, espaço gourmet com churrasqueira e espaço de jogos."
   },
   {
     "key": "beaumont-santa-monica",
@@ -289,7 +290,8 @@ const developments = [
     "imagePage": 3,
     "addressPage": 21,
     "note": null,
-    "date": "28/10/2026"
+    "date": "28/10/2026",
+    "leisure": "Deck externo com piscina semiaquecida, espaço fitness, salão de festas, áreas de convivência e churrasqueira, além de espaços infantil e pet."
   },
   {
     "key": "caribe",
@@ -345,7 +347,8 @@ const developments = [
     "imagePage": 1,
     "addressPage": null,
     "note": "O número do endereço vem da página da Construtora Pacheco.",
-    "date": "02/10/2026"
+    "date": "02/10/2026",
+    "leisure": "Salão de festas, varanda gourmet, bicicletário e hall de entrada."
   },
   {
     "key": "antares",
@@ -551,7 +554,8 @@ const developments = [
     "imagePage": 4,
     "addressPage": 6,
     "note": "O book apresenta a região como Jardim Finotti.",
-    "date": "02/10/2026"
+    "date": "02/10/2026",
+    "leisure": "Piscinas adulta e infantil, sauna, academia, brinquedoteca, salão de festas, área gourmet e bicicletário."
   },
   {
     "key": "isaac",
@@ -647,7 +651,8 @@ const developments = [
     "imagePage": 3,
     "addressPage": 4,
     "note": "O book apresenta a região como Finotti.",
-    "date": "26/10/2026"
+    "date": "26/10/2026",
+    "leisure": "No rooftop, espaço gourmet para encontros, academia, espaço infantil e coworking. O prédio também tem bicicletário."
   },
   {
     "key": "beaumont-finotti",
@@ -689,6 +694,7 @@ const developments = [
     "imagePage": 1,
     "addressPage": null,
     "note": "O book e o cadastro da filial identificam a via como avenida. A tabela usa Rua José Paes de Almeida.",
-    "date": "28/10/2026"
+    "date": "28/10/2026",
+    "leisure": "Academia equipada, espaço infantil, salão de festas com churrasqueira e espaço com forno de pizza."
   }
 ];

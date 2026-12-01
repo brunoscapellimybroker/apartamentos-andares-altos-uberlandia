@@ -68,6 +68,7 @@ function openDevelopment(development) {
       <span class="parking">${quantity(unit.parking, "vaga")} de garagem</span>
       <strong class="price">${currency.format(unit.price)}</strong>
     </li>`).join("");
+  document.querySelector("#leisure-description").textContent = development.leisure;
   document.querySelector("#address").textContent =
     development.address + " · " + development.neighborhood + " · Uberlândia, MG";
   document.querySelector("#map").href = mapLink(development);

@@ -50,7 +50,8 @@ dialog::backdrop{background:#0d211cb8}
 .area{display:block;color:var(--muted);font-size:.875rem}
 .price{display:block;margin-top:auto;padding-top:4px;font-variant-numeric:tabular-nums;white-space:nowrap}
 .location{display:flex;justify-content:space-between;align-items:center;gap:10px;border-top:1px solid var(--line);margin-top:16px;padding-top:9px}
-.location p{color:var(--muted);font-size:.9375rem;margin-top:2px}
+.leisure{border-top:1px solid var(--line);margin-top:16px;padding-top:9px}
+.location p,.leisure p{color:var(--muted);font-size:.9375rem;margin-top:2px}
 .gallery-jump{padding:0;border:0;background:transparent;text-decoration:underline}
 .building-gallery{border-top:1px solid var(--line);margin-top:12px;padding-top:10px}
 #gallery-title{scroll-margin-top:12px}
