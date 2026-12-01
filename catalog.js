@@ -4,77 +4,46 @@ const developments = [
     "name": "Legacy Residence",
     "neighborhood": "Patrimônio",
     "address": "Rua Ipanema, 297",
-    "features": "Piscina, academia e salão de eventos",
-    "addressPage": 3,
-    "note": null,
-    "book": "LEGACY Residence.pdf",
-    "imagePage": 1,
+    "photos": [
+      [
+        "img/legacy.webp",
+        "Fachada"
+      ],
+      [
+        "img/legacy-2.webp",
+        "Piscina"
+      ]
+    ],
     "units": [
       {
         "unit": "704",
-        "floor": 7,
-        "typology": "Apto. Tipo",
         "area": "91.52",
-        "outside": null,
-        "beds": 3,
-        "suites": 1,
-        "baths": 2,
-        "parking": 2
+        "price": 850000
       },
       {
         "unit": "801",
-        "floor": 8,
-        "typology": "Apto. Tipo",
         "area": "91.52",
-        "outside": null,
-        "beds": 3,
-        "suites": 1,
-        "baths": 2,
-        "parking": 2
+        "price": 856000
       },
       {
         "unit": "804",
-        "floor": 8,
-        "typology": "Apto. Tipo",
         "area": "91.52",
-        "outside": null,
-        "beds": 3,
-        "suites": 1,
-        "baths": 2,
-        "parking": 2
+        "price": 856000
       },
       {
         "unit": "901",
-        "floor": 9,
-        "typology": "Apto. Tipo",
         "area": "91.52",
-        "outside": null,
-        "beds": 3,
-        "suites": 1,
-        "baths": 2,
-        "parking": 2
+        "price": 880000
       },
       {
         "unit": "1001",
-        "floor": 10,
-        "typology": "Cobertura",
         "area": "179.91",
-        "outside": null,
-        "beds": 3,
-        "suites": 1,
-        "baths": 2,
-        "parking": 3
+        "price": 2400000
       },
       {
         "unit": "1002",
-        "floor": 10,
-        "typology": "Cobertura",
         "area": "179.91",
-        "outside": null,
-        "beds": 3,
-        "suites": 1,
-        "baths": 2,
-        "parking": 4
+        "price": 2100000
       }
     ]
   },
@@ -83,187 +52,96 @@ const developments = [
     "name": "Beaumont Santa Mônica",
     "neighborhood": "Santa Mônica",
     "address": "Rua Péricles Vieira da Mota, 937",
-    "features": "Plantas com varanda gourmet",
-    "addressPage": 21,
-    "note": null,
-    "book": "Beaumont Santa Mônica book.pdf",
-    "imagePage": 3,
+    "photos": [
+      [
+        "img/beaumont-santa-monica.webp",
+        "Fachada"
+      ],
+      [
+        "img/beaumont-santa-monica-2.webp",
+        "Ambiente interno ilustrativo"
+      ]
+    ],
     "units": [
       {
         "unit": "602",
-        "floor": 6,
-        "typology": "Apto. Tipo",
         "area": "123.22",
-        "outside": null,
-        "beds": 3,
-        "suites": 1,
-        "baths": 2,
-        "parking": 2
+        "price": 1070600
       },
       {
         "unit": "603",
-        "floor": 6,
-        "typology": "Apto. Tipo",
         "area": "107.76",
-        "outside": null,
-        "beds": 3,
-        "suites": 1,
-        "baths": 2,
-        "parking": 2
+        "price": 918900
       },
       {
         "unit": "702",
-        "floor": 7,
-        "typology": "Apto. Tipo",
         "area": "123.22",
-        "outside": null,
-        "beds": 3,
-        "suites": 1,
-        "baths": 2,
-        "parking": 2
+        "price": 1076670
       },
       {
         "unit": "704",
-        "floor": 7,
-        "typology": "Apto. Tipo",
         "area": "107.76",
-        "outside": null,
-        "beds": 3,
-        "suites": 1,
-        "baths": 2,
-        "parking": 2
+        "price": 928000
       },
       {
         "unit": "802",
-        "floor": 8,
-        "typology": "Apto. Tipo",
         "area": "123.22",
-        "outside": null,
-        "beds": 3,
-        "suites": 1,
-        "baths": 2,
-        "parking": 2
+        "price": 1105950
       },
       {
         "unit": "803",
-        "floor": 8,
-        "typology": "Apto. Tipo",
         "area": "107.76",
-        "outside": null,
-        "beds": 3,
-        "suites": 1,
-        "baths": 2,
-        "parking": 2
+        "price": 938300
       },
       {
         "unit": "804",
-        "floor": 8,
-        "typology": "Apto. Tipo",
         "area": "107.76",
-        "outside": null,
-        "beds": 3,
-        "suites": 1,
-        "baths": 2,
-        "parking": 2
+        "price": 938300
       },
       {
         "unit": "901",
-        "floor": 9,
-        "typology": "Apto. Tipo",
         "area": "123.22",
-        "outside": null,
-        "beds": 3,
-        "suites": 1,
-        "baths": 2,
-        "parking": 2
+        "price": 1132000
       },
       {
         "unit": "903",
-        "floor": 9,
-        "typology": "Apto. Tipo",
         "area": "107.76",
-        "outside": null,
-        "beds": 3,
-        "suites": 1,
-        "baths": 2,
-        "parking": 2
+        "price": 948400
       },
       {
         "unit": "904",
-        "floor": 9,
-        "typology": "Apto. Tipo",
         "area": "107.76",
-        "outside": null,
-        "beds": 3,
-        "suites": 1,
-        "baths": 2,
-        "parking": 2
+        "price": 948400
       },
       {
         "unit": "1001",
-        "floor": 10,
-        "typology": "Apto. Tipo",
         "area": "123.22",
-        "outside": null,
-        "beds": 3,
-        "suites": 1,
-        "baths": 2,
-        "parking": 2
+        "price": 1127700
       },
       {
         "unit": "1002",
-        "floor": 10,
-        "typology": "Apto. Tipo",
         "area": "123.22",
-        "outside": null,
-        "beds": 3,
-        "suites": 1,
-        "baths": 2,
-        "parking": 2
+        "price": 1127700
       },
       {
         "unit": "1003",
-        "floor": 10,
-        "typology": "Apto. Tipo",
         "area": "107.76",
-        "outside": null,
-        "beds": 3,
-        "suites": 1,
-        "baths": 2,
-        "parking": 2
+        "price": 965000
       },
       {
         "unit": "1004",
-        "floor": 10,
-        "typology": "Apto. Tipo",
         "area": "107.76",
-        "outside": null,
-        "beds": 3,
-        "suites": 1,
-        "baths": 2,
-        "parking": 2
+        "price": 965000
       },
       {
         "unit": "1103",
-        "floor": 11,
-        "typology": "Apto. Tipo",
         "area": "107.76",
-        "outside": null,
-        "beds": 3,
-        "suites": 1,
-        "baths": 2,
-        "parking": 2
+        "price": 995000
       },
       {
         "unit": "1104",
-        "floor": 11,
-        "typology": "Apto. Tipo",
         "area": "107.76",
-        "outside": null,
-        "beds": 3,
-        "suites": 1,
-        "baths": 2,
-        "parking": 2
+        "price": 995000
       }
     ]
   },
@@ -272,33 +150,26 @@ const developments = [
     "name": "Caribe",
     "neighborhood": "Patrimônio",
     "address": "Rua Tenente Rafael de Freitas, 750",
-    "features": "Salão de festas, bicicletário e espaço gourmet",
-    "addressPage": null,
-    "note": "O número do endereço vem da página da Construtora Pacheco.",
-    "book": "Cariby Book.pdf",
-    "imagePage": 1,
+    "photos": [
+      [
+        "img/caribe.webp",
+        "Fachada"
+      ],
+      [
+        "img/caribe-2.webp",
+        "Salão de festas"
+      ]
+    ],
     "units": [
       {
         "unit": "904",
-        "floor": 9,
-        "typology": "Apto. Tipo",
         "area": "101.01",
-        "outside": null,
-        "beds": 3,
-        "suites": 1,
-        "baths": 2,
-        "parking": 2
+        "price": 960750
       },
       {
         "unit": "1001",
-        "floor": 10,
-        "typology": "Cobertura",
         "area": "236.85",
-        "outside": null,
-        "beds": 3,
-        "suites": 1,
-        "baths": 2,
-        "parking": 2
+        "price": 2865500
       }
     ]
   },
@@ -307,198 +178,101 @@ const developments = [
     "name": "Antares",
     "neighborhood": "Santa Mônica",
     "address": "Avenida César Finotti, 70",
-    "features": "Piscina, sauna e academia",
-    "addressPage": 6,
-    "note": "O book apresenta a região como Jardim Finotti.",
-    "book": "Antares book.pdf",
-    "imagePage": 4,
+    "photos": [
+      [
+        "img/antares.webp",
+        "Fachada"
+      ],
+      [
+        "img/antares-2.webp",
+        "Área da piscina"
+      ]
+    ],
     "units": [
       {
         "unit": "603",
-        "floor": 6,
-        "typology": "Apto. Tipo",
         "area": "103.66",
-        "outside": null,
-        "beds": 3,
-        "suites": 1,
-        "baths": 2,
-        "parking": 2
+        "price": 813000
       },
       {
         "unit": "703",
-        "floor": 7,
-        "typology": "Apto. Tipo",
         "area": "103.66",
-        "outside": null,
-        "beds": 3,
-        "suites": 1,
-        "baths": 2,
-        "parking": 2
+        "price": 824000
       },
       {
         "unit": "803",
-        "floor": 8,
-        "typology": "Apto. Tipo",
         "area": "103.66",
-        "outside": null,
-        "beds": 3,
-        "suites": 1,
-        "baths": 2,
-        "parking": 2
+        "price": 834000
       },
       {
         "unit": "804",
-        "floor": 8,
-        "typology": "Apto. Tipo",
         "area": "103.66",
-        "outside": null,
-        "beds": 3,
-        "suites": 1,
-        "baths": 2,
-        "parking": 2
+        "price": 834000
       },
       {
         "unit": "903",
-        "floor": 9,
-        "typology": "Apto. Tipo",
         "area": "103.66",
-        "outside": null,
-        "beds": 3,
-        "suites": 1,
-        "baths": 2,
-        "parking": 2
+        "price": 845000
       },
       {
         "unit": "904",
-        "floor": 9,
-        "typology": "Apto. Tipo",
         "area": "103.66",
-        "outside": null,
-        "beds": 3,
-        "suites": 1,
-        "baths": 2,
-        "parking": 2
+        "price": 845000
       },
       {
         "unit": "1001",
-        "floor": 10,
-        "typology": "Apto. Tipo",
         "area": "105.75",
-        "outside": null,
-        "beds": 3,
-        "suites": 1,
-        "baths": 2,
-        "parking": 2
+        "price": 872000
       },
       {
         "unit": "1003",
-        "floor": 10,
-        "typology": "Apto. Tipo",
         "area": "103.66",
-        "outside": null,
-        "beds": 3,
-        "suites": 1,
-        "baths": 2,
-        "parking": 2
+        "price": 855000
       },
       {
         "unit": "1004",
-        "floor": 10,
-        "typology": "Apto. Tipo",
         "area": "103.66",
-        "outside": null,
-        "beds": 3,
-        "suites": 1,
-        "baths": 2,
-        "parking": 2
+        "price": 855000
       },
       {
         "unit": "1101",
-        "floor": 11,
-        "typology": "Apto. Tipo",
         "area": "105.75",
-        "outside": null,
-        "beds": 3,
-        "suites": 1,
-        "baths": 2,
-        "parking": 2
+        "price": 882000
       },
       {
         "unit": "1102",
-        "floor": 11,
-        "typology": "Apto. Tipo",
         "area": "105.75",
-        "outside": null,
-        "beds": 3,
-        "suites": 1,
-        "baths": 2,
-        "parking": 2
+        "price": 879000
       },
       {
         "unit": "1103",
-        "floor": 11,
-        "typology": "Apto. Tipo",
         "area": "103.66",
-        "outside": null,
-        "beds": 3,
-        "suites": 1,
-        "baths": 2,
-        "parking": 2
+        "price": 865000
       },
       {
         "unit": "1104",
-        "floor": 11,
-        "typology": "Apto. Tipo",
         "area": "103.66",
-        "outside": null,
-        "beds": 3,
-        "suites": 1,
-        "baths": 2,
-        "parking": 2
+        "price": 865000
       },
       {
         "unit": "1201",
-        "floor": 12,
-        "typology": "Apto. Tipo",
         "area": "105.75",
-        "outside": null,
-        "beds": 3,
-        "suites": 1,
-        "baths": 2,
-        "parking": 2
+        "price": 892000
       },
       {
         "unit": "1202",
-        "floor": 12,
-        "typology": "Apto. Tipo",
         "area": "105.75",
-        "outside": null,
-        "beds": 3,
-        "suites": 1,
-        "baths": 2,
-        "parking": 2
+        "price": 889000
       },
       {
         "unit": "1203",
-        "floor": 12,
-        "typology": "Apto. Tipo",
         "area": "103.66",
-        "outside": null,
-        "beds": 3,
-        "suites": 1,
-        "baths": 2,
-        "parking": 2
+        "price": 875000
       },
       {
         "unit": "1204",
-        "floor": 12,
-        "typology": "Apto. Tipo",
         "area": "103.66",
-        "outside": null,
-        "beds": 3,
-        "suites": 1,
-        "baths": 2,
-        "parking": 2
+        "price": 875000
       }
     ]
   },
@@ -507,77 +281,46 @@ const developments = [
     "name": "Isaac 321",
     "neighborhood": "Santa Mônica",
     "address": "Rua Isaac de Oliveira, 321",
-    "features": "Coworking, espaço fitness e espaço kids",
-    "addressPage": 4,
-    "note": "O book apresenta a região como Finotti.",
-    "book": "Isaac 321 book.pdf",
-    "imagePage": 3,
+    "photos": [
+      [
+        "img/isaac.webp",
+        "Fachada"
+      ],
+      [
+        "img/isaac-2.webp",
+        "Outra vista da fachada"
+      ]
+    ],
     "units": [
       {
         "unit": "603",
-        "floor": 6,
-        "typology": "Apto. Tipo",
         "area": "82.43",
-        "outside": "4.18",
-        "beds": 3,
-        "suites": 1,
-        "baths": 2,
-        "parking": 2
+        "price": 719000
       },
       {
         "unit": "701",
-        "floor": 7,
-        "typology": "Apto. Tipo",
         "area": "88.12",
-        "outside": null,
-        "beds": 3,
-        "suites": 1,
-        "baths": 2,
-        "parking": 2
+        "price": 754000
       },
       {
         "unit": "802",
-        "floor": 8,
-        "typology": "Apto. Tipo",
         "area": "84.38",
-        "outside": null,
-        "beds": 3,
-        "suites": 1,
-        "baths": 2,
-        "parking": 2
+        "price": 754000
       },
       {
         "unit": "901",
-        "floor": 9,
-        "typology": "Apto. Tipo",
         "area": "88.12",
-        "outside": null,
-        "beds": 3,
-        "suites": 1,
-        "baths": 2,
-        "parking": 2
+        "price": 794000
       },
       {
         "unit": "903",
-        "floor": 9,
-        "typology": "Apto. Tipo",
         "area": "82.43",
-        "outside": "4.14",
-        "beds": 3,
-        "suites": 1,
-        "baths": 2,
-        "parking": 2
+        "price": 749000
       },
       {
         "unit": "1001",
-        "floor": 10,
-        "typology": "Duplex",
         "area": "216.23",
-        "outside": null,
-        "beds": 4,
-        "suites": 4,
-        "baths": 5,
-        "parking": 4
+        "price": 1947000
       }
     ]
   },
@@ -586,22 +329,21 @@ const developments = [
     "name": "Beaumont Finotti",
     "neighborhood": "Santa Mônica",
     "address": "Avenida José Paes de Almeida, 520",
-    "features": "Apartamentos com varanda gourmet",
-    "addressPage": null,
-    "note": "O book e o cadastro da filial identificam a via como avenida. A tabela usa Rua José Paes de Almeida.",
-    "book": "Beaumont Finotti book.pdf",
-    "imagePage": 1,
+    "photos": [
+      [
+        "img/beaumont-finotti.webp",
+        "Fachada"
+      ],
+      [
+        "img/beaumont-finotti-2.webp",
+        "Outra vista da fachada"
+      ]
+    ],
     "units": [
       {
         "unit": "601",
-        "floor": 6,
-        "typology": "Apto. Tipo",
         "area": "97.09",
-        "outside": null,
-        "beds": 3,
-        "suites": 1,
-        "baths": 2,
-        "parking": 2
+        "price": 790000
       }
     ]
   }

@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Compare apartamentos, duplex e coberturas a partir do 6º andar em Uberlândia. Metragens, características e localização.">
+  <meta name="description" content="Consulte a metragem e o valor por unidade dos apartamentos a partir do 6º andar em Uberlândia.">
   <meta name="theme-color" content="#142d29">
   <title>Apartamentos em andares altos | Uberlândia</title>
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' rx='9' fill='%23142d29'/%3E%3Cpath d='M11 30V16h6v14m5 0V10h7v20M9 30h22' fill='none' stroke='%23e3c79c' stroke-width='2'/%3E%3C/svg%3E">
@@ -12,70 +12,38 @@
   <script src="app.js" defer></script>
 </head>
 <body>
-  <a class="skip" href="#unidades">Pular para as unidades</a>
   <header class="mast">
-    <div class="wrap mast-inner">
-      <a class="brand" href="#inicio">
-        <svg aria-hidden="true" width="30" height="30" viewBox="0 0 32 32" fill="none"><path d="M7 25V13h6v12m5 0V6h7v19M5 25h22" stroke="currentColor" stroke-width="1.5"/><path d="M10 16v2m11-8v2m0 3v2m0 3v2" stroke="currentColor" stroke-width="1.5"/></svg>
-        <span>Imóveis em Uberlândia</span>
-      </a>
-      <nav aria-label="Principal">
-        <a href="#unidades">Unidades</a>
-        <a href="#empreendimentos">Empreendimentos</a>
-      </nav>
+    <div class="wrap brand">
+      <svg aria-hidden="true" width="27" height="27" viewBox="0 0 32 32" fill="none"><path d="M7 25V13h6v12m5 0V6h7v19M5 25h22" stroke="currentColor" stroke-width="1.5"/><path d="M10 16v2m11-8v2m0 3v2m0 3v2" stroke="currentColor" stroke-width="1.5"/></svg>
+      Imóveis em Uberlândia
     </div>
   </header>
-  <main id="inicio">
-    <section class="hero" aria-labelledby="intro">
-      <div class="hero-image"></div>
-      <div class="wrap hero-inner">
-        <p class="overline">Uberlândia, MG</p>
-        <h1 id="intro">Apartamentos<br>em andares altos</h1>
-        <p class="hero-lede">Compare apartamentos, coberturas e duplex do 6º andar em diante, no Santa Mônica e no Patrimônio.</p>
-        <a class="button button-gold" href="#unidades">Comparar unidades</a>
+  <main class="wrap">
+    <div class="intro">
+      <div>
+        <p class="overline">Uberlândia, MG · 6º andar em diante</p>
+        <h1>Empreendimentos</h1>
       </div>
-      <p class="image-credit">Antares · perspectiva do book</p>
-    </section>
-    <div class="overview">
-      <dl class="wrap metrics">
-        <div><dd id="metric-units"></dd><dt>Unidades no catálogo</dt></div>
-        <div><dd id="metric-developments"></dd><dt>Empreendimentos</dt></div>
-        <div><dd id="metric-neighborhoods"></dd><dt>Bairros</dt></div>
-      </dl>
+      <p class="reference">Valores de outubro de 2026. Confirme o preço e a disponibilidade com a construtora.</p>
     </div>
-    <section class="wrap listings" id="unidades" aria-labelledby="list-title">
-      <div class="section-head">
-        <div><p class="overline">Metragens e características</p><h2 id="list-title">Compare as unidades</h2></div>
-        <p class="reference">Consulte a construtora para confirmar a disponibilidade de cada unidade.</p>
-      </div>
-      <form class="filters" id="filters">
-        <label>Empreendimento<select name="development" id="development"><option value="">Todos</option></select></label>
-        <label>Bairro<select name="neighborhood" id="neighborhood"><option value="">Todos</option></select></label>
-        <label>Andar mínimo<select name="floor" id="floor"></select></label>
-
-        <label>Ordenar por<select name="sort" id="sort"><option value="floor">Menor andar</option><option value="top">Maior andar</option><option value="area">Maior área interna</option></select></label>
-      </form>
-      <div class="results-bar">
-        <p aria-live="polite" id="result-count"></p>
-        <button type="button" class="text-button" id="clear">Limpar filtros</button>
-      </div>
-
-      <p class="no-results" id="empty" hidden>Nenhuma unidade corresponde aos filtros.</p>
-      <noscript><p>Ative o JavaScript para exibir e filtrar as unidades.</p></noscript>
-      <div class="unit-grid" id="rows"></div>
-    </section>
-    <section class="locations" id="empreendimentos" aria-labelledby="locations-title">
-      <div class="wrap">
-        <div class="section-head"><div><p class="overline">Uberlândia, MG</p><h2 id="locations-title">Empreendimentos e localização</h2></div></div>
-        <div class="cards" id="cards"></div>
-      </div>
-    </section>
+    <noscript><p>Ative o JavaScript para exibir as unidades.</p></noscript>
+    <div class="developments" id="developments"></div>
   </main>
-  <footer><div class="wrap footer-inner"><strong>Imóveis em Uberlândia</strong><p>O andar segue a numeração das unidades nos materiais dos empreendimentos. Imagens ilustrativas dos books.</p></div></footer>
-  <dialog id="unit-detail" aria-labelledby="unit-title">
-    <div class="dialog-shell">
-      <form method="dialog"><button class="text-button close" aria-label="Fechar detalhes">Fechar</button></form>
-      <div id="detail-body"></div>
+  <dialog id="unit-dialog" aria-labelledby="dialog-title">
+    <div class="dialog-inner">
+      <div class="dialog-header">
+        <div>
+          <h2 id="dialog-title"></h2>
+          <p class="dialog-unit" id="dialog-unit"></p>
+        </div>
+        <form method="dialog"><button class="close" type="submit">Fechar</button></form>
+      </div>
+      <div class="gallery" id="gallery"></div>
+      <p class="image-note">Imagens ilustrativas dos books.</p>
+      <section class="location" aria-labelledby="location-title">
+        <div><h3 id="location-title">Localização</h3><p id="address"></p></div>
+        <a class="map" id="map" target="_blank" rel="noopener">Ver no Google Maps</a>
+      </section>
     </div>
   </dialog>
 </body>
