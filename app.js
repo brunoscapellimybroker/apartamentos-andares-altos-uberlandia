@@ -20,6 +20,24 @@ function unitDescription(unit) {
     " e " + quantity(unit.suites, "suíte") + ".";
 }
 
+function renderUnitPlans(unit) {
+  if (!unit.plans?.length) return "";
+  const title = unit.plans.length === 1 ? "Ver planta" : "Ver plantas do duplex";
+  return `
+    <details class="unit-plans">
+      <summary>${title}</summary>
+      ${unit.plans.map(([image, label, original]) => `
+        <figure>
+          <a href="${original}" target="_blank" rel="noopener"
+            aria-label="Ampliar ${label.toLowerCase()} da unidade ${unit.unit} no site da Morais">
+            <img src="${image}?v=20261201-7" alt="${label} da unidade ${unit.unit}" loading="lazy" decoding="async">
+          </a>
+          <figcaption>${label}</figcaption>
+        </figure>`).join("")}
+      <p class="note"><a href="https://moraisconstrutora.com/isaac321-disponibilidade/" target="_blank" rel="noopener">Fonte das plantas · Morais Construtora</a></p>
+    </details>`;
+}
+
 function mapLink(development) {
   const address = [development.address, development.neighborhood, "Uberlândia, MG"].join(", ");
   return "https://www.google.com/maps/search/?api=1&query=" + encodeURIComponent(address);
@@ -67,6 +85,7 @@ function openDevelopment(development) {
       ${unit.outside ? `<span class="area">${decimal.format(Number(unit.outside))} m² externos</span>` : ""}
       <span class="parking">${quantity(unit.parking, "vaga")} de garagem</span>
       <strong class="price">${currency.format(unit.price)}</strong>
+      ${renderUnitPlans(unit)}
     </li>`).join("");
   document.querySelector("#leisure-description").textContent = development.leisure;
   document.querySelector("#address").textContent =

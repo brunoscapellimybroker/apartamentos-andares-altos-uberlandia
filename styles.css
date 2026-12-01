@@ -47,6 +47,12 @@ dialog::backdrop{background:#0d211cb8}
 .unit-description{margin:2px 0 4px}
 .parking{font-weight:650;margin:5px 0 3px}
 .unit h4{font-size:.975rem}
+.unit-cards:has(.unit-plans[open]){align-items:start}
+.unit-plans summary{min-height:32px}
+.unit-plans figure{margin:6px 0 10px}
+.unit-plans figure a{display:block}
+.unit-plans img{display:block;width:100%;height:auto;background:white;border:1px solid var(--line);border-radius:5px}
+.unit-plans figcaption{margin-top:3px;color:var(--muted);font-size:.875rem}
 .area{display:block;color:var(--muted);font-size:.875rem}
 .price{display:block;margin-top:auto;padding-top:4px;font-variant-numeric:tabular-nums;white-space:nowrap}
 .location{display:flex;justify-content:space-between;align-items:center;gap:10px;border-top:1px solid var(--line);margin-top:16px;padding-top:9px}

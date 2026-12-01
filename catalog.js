@@ -593,7 +593,14 @@ const developments = [
         "beds": 3,
         "suites": 1,
         "parking": 2,
-        "outside": "4.18"
+        "outside": "4.18",
+        "plans": [
+          [
+            "img/isaac-plantas/03.webp",
+            "Planta do final 03",
+            "https://moraisconstrutora.com/isaac321-disponibilidade/assets/Apartamento%20Final%2003-IvsbUkhC.png"
+          ]
+        ]
       },
       {
         "unit": "701",
@@ -603,7 +610,14 @@ const developments = [
         "beds": 3,
         "suites": 1,
         "parking": 2,
-        "outside": null
+        "outside": null,
+        "plans": [
+          [
+            "img/isaac-plantas/01.webp",
+            "Planta do final 01",
+            "https://moraisconstrutora.com/isaac321-disponibilidade/assets/Apartamento%20Final%2001-0agEmwbt.png"
+          ]
+        ]
       },
       {
         "unit": "802",
@@ -613,7 +627,14 @@ const developments = [
         "beds": 3,
         "suites": 1,
         "parking": 2,
-        "outside": null
+        "outside": null,
+        "plans": [
+          [
+            "img/isaac-plantas/02.webp",
+            "Planta do final 02",
+            "https://moraisconstrutora.com/isaac321-disponibilidade/assets/Apartamento%20Final%2002-440SZaKh.png"
+          ]
+        ]
       },
       {
         "unit": "901",
@@ -623,7 +644,14 @@ const developments = [
         "beds": 3,
         "suites": 1,
         "parking": 2,
-        "outside": null
+        "outside": null,
+        "plans": [
+          [
+            "img/isaac-plantas/01.webp",
+            "Planta do final 01",
+            "https://moraisconstrutora.com/isaac321-disponibilidade/assets/Apartamento%20Final%2001-0agEmwbt.png"
+          ]
+        ]
       },
       {
         "unit": "903",
@@ -633,7 +661,14 @@ const developments = [
         "beds": 3,
         "suites": 1,
         "parking": 2,
-        "outside": "4.14"
+        "outside": "4.14",
+        "plans": [
+          [
+            "img/isaac-plantas/03.webp",
+            "Planta do final 03",
+            "https://moraisconstrutora.com/isaac321-disponibilidade/assets/Apartamento%20Final%2003-IvsbUkhC.png"
+          ]
+        ]
       },
       {
         "unit": "1001",
@@ -643,7 +678,19 @@ const developments = [
         "beds": 4,
         "suites": 4,
         "parking": 4,
-        "outside": null
+        "outside": null,
+        "plans": [
+          [
+            "img/isaac-plantas/inferior.webp",
+            "Pavimento inferior do duplex",
+            "https://moraisconstrutora.com/isaac321-disponibilidade/assets/Duplex%20Pavimento%20Inferior-CLYKZjgj.png"
+          ],
+          [
+            "img/isaac-plantas/superior.webp",
+            "Pavimento superior do duplex",
+            "https://moraisconstrutora.com/isaac321-disponibilidade/assets/Duplex%20Pavimetno%20Superior-CS1ROzvw.png"
+          ]
+        ]
       }
     ],
     "features": "Coworking, espaço fitness e espaço kids",
