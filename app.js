@@ -32,7 +32,7 @@ function openUnit(development, unit) {
   document.querySelector("#dialog-unit").textContent = "Unidade " + unit;
   gallery.innerHTML = development.photos.map(([path, label]) => `
     <figure>
-      <img src="${path}" alt="${label} — ${development.name}" decoding="async">
+      <img src="${path}?v=20261201-2" alt="${label} — ${development.name}" decoding="async">
       <figcaption>${label}</figcaption>
     </figure>`).join("");
   const address = development.address + " · " + development.neighborhood + " · Uberlândia, MG";
