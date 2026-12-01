@@ -12,38 +12,80 @@ const developments = [
       [
         "img/legacy-2.webp",
         "Piscina"
+      ],
+      [
+        "img/legacy-3.webp",
+        "Salão de eventos"
+      ],
+      [
+        "img/legacy-4.webp",
+        "Hall de entrada"
+      ],
+      [
+        "img/legacy-5.webp",
+        "Academia"
       ]
     ],
     "units": [
       {
         "unit": "704",
         "area": "91.52",
-        "price": 850000
+        "price": 850000,
+        "typology": "Apartamento",
+        "beds": 3,
+        "suites": 1,
+        "parking": 2,
+        "outside": null
       },
       {
         "unit": "801",
         "area": "91.52",
-        "price": 856000
+        "price": 856000,
+        "typology": "Apartamento",
+        "beds": 3,
+        "suites": 1,
+        "parking": 2,
+        "outside": null
       },
       {
         "unit": "804",
         "area": "91.52",
-        "price": 856000
+        "price": 856000,
+        "typology": "Apartamento",
+        "beds": 3,
+        "suites": 1,
+        "parking": 2,
+        "outside": null
       },
       {
         "unit": "901",
         "area": "91.52",
-        "price": 880000
+        "price": 880000,
+        "typology": "Apartamento",
+        "beds": 3,
+        "suites": 1,
+        "parking": 2,
+        "outside": null
       },
       {
         "unit": "1001",
         "area": "179.91",
-        "price": 2400000
+        "price": 2400000,
+        "typology": "Cobertura",
+        "beds": 3,
+        "suites": 1,
+        "parking": 3,
+        "outside": null
       },
       {
         "unit": "1002",
         "area": "179.91",
-        "price": 2100000
+        "price": 2100000,
+        "typology": "Cobertura",
+        "beds": 3,
+        "suites": 1,
+        "parking": 4,
+        "outside": null
       }
     ],
     "features": "Piscina, academia e salão de eventos",
@@ -66,88 +108,180 @@ const developments = [
       [
         "img/beaumont-santa-monica-2.webp",
         "Ambiente interno ilustrativo"
+      ],
+      [
+        "img/beaumont-santa-monica-3.webp",
+        "Sala de estar"
+      ],
+      [
+        "img/beaumont-santa-monica-4.webp",
+        "Quarto decorado"
+      ],
+      [
+        "img/beaumont-santa-monica-5.webp",
+        "Varanda"
       ]
     ],
     "units": [
       {
         "unit": "602",
         "area": "123.22",
-        "price": 1070600
+        "price": 1070600,
+        "typology": "Apartamento",
+        "beds": 3,
+        "suites": 1,
+        "parking": 2,
+        "outside": null
       },
       {
         "unit": "603",
         "area": "107.76",
-        "price": 918900
+        "price": 918900,
+        "typology": "Apartamento",
+        "beds": 3,
+        "suites": 1,
+        "parking": 2,
+        "outside": null
       },
       {
         "unit": "702",
         "area": "123.22",
-        "price": 1076670
+        "price": 1076670,
+        "typology": "Apartamento",
+        "beds": 3,
+        "suites": 1,
+        "parking": 2,
+        "outside": null
       },
       {
         "unit": "704",
         "area": "107.76",
-        "price": 928000
+        "price": 928000,
+        "typology": "Apartamento",
+        "beds": 3,
+        "suites": 1,
+        "parking": 2,
+        "outside": null
       },
       {
         "unit": "802",
         "area": "123.22",
-        "price": 1105950
+        "price": 1105950,
+        "typology": "Apartamento",
+        "beds": 3,
+        "suites": 1,
+        "parking": 2,
+        "outside": null
       },
       {
         "unit": "803",
         "area": "107.76",
-        "price": 938300
+        "price": 938300,
+        "typology": "Apartamento",
+        "beds": 3,
+        "suites": 1,
+        "parking": 2,
+        "outside": null
       },
       {
         "unit": "804",
         "area": "107.76",
-        "price": 938300
+        "price": 938300,
+        "typology": "Apartamento",
+        "beds": 3,
+        "suites": 1,
+        "parking": 2,
+        "outside": null
       },
       {
         "unit": "901",
         "area": "123.22",
-        "price": 1132000
+        "price": 1132000,
+        "typology": "Apartamento",
+        "beds": 3,
+        "suites": 1,
+        "parking": 2,
+        "outside": null
       },
       {
         "unit": "903",
         "area": "107.76",
-        "price": 948400
+        "price": 948400,
+        "typology": "Apartamento",
+        "beds": 3,
+        "suites": 1,
+        "parking": 2,
+        "outside": null
       },
       {
         "unit": "904",
         "area": "107.76",
-        "price": 948400
+        "price": 948400,
+        "typology": "Apartamento",
+        "beds": 3,
+        "suites": 1,
+        "parking": 2,
+        "outside": null
       },
       {
         "unit": "1001",
         "area": "123.22",
-        "price": 1127700
+        "price": 1127700,
+        "typology": "Apartamento",
+        "beds": 3,
+        "suites": 1,
+        "parking": 2,
+        "outside": null
       },
       {
         "unit": "1002",
         "area": "123.22",
-        "price": 1127700
+        "price": 1127700,
+        "typology": "Apartamento",
+        "beds": 3,
+        "suites": 1,
+        "parking": 2,
+        "outside": null
       },
       {
         "unit": "1003",
         "area": "107.76",
-        "price": 965000
+        "price": 965000,
+        "typology": "Apartamento",
+        "beds": 3,
+        "suites": 1,
+        "parking": 2,
+        "outside": null
       },
       {
         "unit": "1004",
         "area": "107.76",
-        "price": 965000
+        "price": 965000,
+        "typology": "Apartamento",
+        "beds": 3,
+        "suites": 1,
+        "parking": 2,
+        "outside": null
       },
       {
         "unit": "1103",
         "area": "107.76",
-        "price": 995000
+        "price": 995000,
+        "typology": "Apartamento",
+        "beds": 3,
+        "suites": 1,
+        "parking": 2,
+        "outside": null
       },
       {
         "unit": "1104",
         "area": "107.76",
-        "price": 995000
+        "price": 995000,
+        "typology": "Apartamento",
+        "beds": 3,
+        "suites": 1,
+        "parking": 2,
+        "outside": null
       }
     ],
     "features": "Plantas com varanda gourmet",
@@ -170,18 +304,40 @@ const developments = [
       [
         "img/caribe-2.webp",
         "Salão de festas"
+      ],
+      [
+        "img/caribe-3.webp",
+        "Hall de entrada"
+      ],
+      [
+        "img/caribe-4.webp",
+        "Bicicletário"
+      ],
+      [
+        "img/caribe-5.webp",
+        "Varanda gourmet"
       ]
     ],
     "units": [
       {
         "unit": "904",
         "area": "101.01",
-        "price": 960750
+        "price": 960750,
+        "typology": "Apartamento",
+        "beds": 3,
+        "suites": 1,
+        "parking": 2,
+        "outside": null
       },
       {
         "unit": "1001",
         "area": "236.85",
-        "price": 2865500
+        "price": 2865500,
+        "typology": "Cobertura",
+        "beds": 3,
+        "suites": 1,
+        "parking": 2,
+        "outside": null
       }
     ],
     "features": "Salão de festas, bicicletário e espaço gourmet",
@@ -204,93 +360,190 @@ const developments = [
       [
         "img/antares-2.webp",
         "Área da piscina"
+      ],
+      [
+        "img/antares-3.webp",
+        "Lounge com churrasqueira"
+      ],
+      [
+        "img/antares-4.webp",
+        "Salão de festas"
+      ],
+      [
+        "img/antares-5.webp",
+        "Academia"
       ]
     ],
     "units": [
       {
         "unit": "603",
         "area": "103.66",
-        "price": 813000
+        "price": 813000,
+        "typology": "Apartamento",
+        "beds": 3,
+        "suites": 1,
+        "parking": 2,
+        "outside": null
       },
       {
         "unit": "703",
         "area": "103.66",
-        "price": 824000
+        "price": 824000,
+        "typology": "Apartamento",
+        "beds": 3,
+        "suites": 1,
+        "parking": 2,
+        "outside": null
       },
       {
         "unit": "803",
         "area": "103.66",
-        "price": 834000
+        "price": 834000,
+        "typology": "Apartamento",
+        "beds": 3,
+        "suites": 1,
+        "parking": 2,
+        "outside": null
       },
       {
         "unit": "804",
         "area": "103.66",
-        "price": 834000
+        "price": 834000,
+        "typology": "Apartamento",
+        "beds": 3,
+        "suites": 1,
+        "parking": 2,
+        "outside": null
       },
       {
         "unit": "903",
         "area": "103.66",
-        "price": 845000
+        "price": 845000,
+        "typology": "Apartamento",
+        "beds": 3,
+        "suites": 1,
+        "parking": 2,
+        "outside": null
       },
       {
         "unit": "904",
         "area": "103.66",
-        "price": 845000
+        "price": 845000,
+        "typology": "Apartamento",
+        "beds": 3,
+        "suites": 1,
+        "parking": 2,
+        "outside": null
       },
       {
         "unit": "1001",
         "area": "105.75",
-        "price": 872000
+        "price": 872000,
+        "typology": "Apartamento",
+        "beds": 3,
+        "suites": 1,
+        "parking": 2,
+        "outside": null
       },
       {
         "unit": "1003",
         "area": "103.66",
-        "price": 855000
+        "price": 855000,
+        "typology": "Apartamento",
+        "beds": 3,
+        "suites": 1,
+        "parking": 2,
+        "outside": null
       },
       {
         "unit": "1004",
         "area": "103.66",
-        "price": 855000
+        "price": 855000,
+        "typology": "Apartamento",
+        "beds": 3,
+        "suites": 1,
+        "parking": 2,
+        "outside": null
       },
       {
         "unit": "1101",
         "area": "105.75",
-        "price": 882000
+        "price": 882000,
+        "typology": "Apartamento",
+        "beds": 3,
+        "suites": 1,
+        "parking": 2,
+        "outside": null
       },
       {
         "unit": "1102",
         "area": "105.75",
-        "price": 879000
+        "price": 879000,
+        "typology": "Apartamento",
+        "beds": 3,
+        "suites": 1,
+        "parking": 2,
+        "outside": null
       },
       {
         "unit": "1103",
         "area": "103.66",
-        "price": 865000
+        "price": 865000,
+        "typology": "Apartamento",
+        "beds": 3,
+        "suites": 1,
+        "parking": 2,
+        "outside": null
       },
       {
         "unit": "1104",
         "area": "103.66",
-        "price": 865000
+        "price": 865000,
+        "typology": "Apartamento",
+        "beds": 3,
+        "suites": 1,
+        "parking": 2,
+        "outside": null
       },
       {
         "unit": "1201",
         "area": "105.75",
-        "price": 892000
+        "price": 892000,
+        "typology": "Apartamento",
+        "beds": 3,
+        "suites": 1,
+        "parking": 2,
+        "outside": null
       },
       {
         "unit": "1202",
         "area": "105.75",
-        "price": 889000
+        "price": 889000,
+        "typology": "Apartamento",
+        "beds": 3,
+        "suites": 1,
+        "parking": 2,
+        "outside": null
       },
       {
         "unit": "1203",
         "area": "103.66",
-        "price": 875000
+        "price": 875000,
+        "typology": "Apartamento",
+        "beds": 3,
+        "suites": 1,
+        "parking": 2,
+        "outside": null
       },
       {
         "unit": "1204",
         "area": "103.66",
-        "price": 875000
+        "price": 875000,
+        "typology": "Apartamento",
+        "beds": 3,
+        "suites": 1,
+        "parking": 2,
+        "outside": null
       }
     ],
     "features": "Piscina, sauna e academia",
@@ -313,38 +566,80 @@ const developments = [
       [
         "img/isaac-2.webp",
         "Outra vista da fachada"
+      ],
+      [
+        "img/isaac-3.webp",
+        "Espaço gourmet"
+      ],
+      [
+        "img/isaac-4.webp",
+        "Espaço fitness"
+      ],
+      [
+        "img/isaac-5.webp",
+        "Lobby"
       ]
     ],
     "units": [
       {
         "unit": "603",
         "area": "82.43",
-        "price": 719000
+        "price": 719000,
+        "typology": "Apartamento",
+        "beds": 3,
+        "suites": 1,
+        "parking": 2,
+        "outside": "4.18"
       },
       {
         "unit": "701",
         "area": "88.12",
-        "price": 754000
+        "price": 754000,
+        "typology": "Apartamento",
+        "beds": 3,
+        "suites": 1,
+        "parking": 2,
+        "outside": null
       },
       {
         "unit": "802",
         "area": "84.38",
-        "price": 754000
+        "price": 754000,
+        "typology": "Apartamento",
+        "beds": 3,
+        "suites": 1,
+        "parking": 2,
+        "outside": null
       },
       {
         "unit": "901",
         "area": "88.12",
-        "price": 794000
+        "price": 794000,
+        "typology": "Apartamento",
+        "beds": 3,
+        "suites": 1,
+        "parking": 2,
+        "outside": null
       },
       {
         "unit": "903",
         "area": "82.43",
-        "price": 749000
+        "price": 749000,
+        "typology": "Apartamento",
+        "beds": 3,
+        "suites": 1,
+        "parking": 2,
+        "outside": "4.14"
       },
       {
         "unit": "1001",
         "area": "216.23",
-        "price": 1947000
+        "price": 1947000,
+        "typology": "Duplex",
+        "beds": 4,
+        "suites": 4,
+        "parking": 4,
+        "outside": null
       }
     ],
     "features": "Coworking, espaço fitness e espaço kids",
@@ -367,13 +662,26 @@ const developments = [
       [
         "img/beaumont-finotti-2.webp",
         "Outra vista da fachada"
+      ],
+      [
+        "img/beaumont-finotti-3.webp",
+        "Planta de 72,06 m² do empreendimento"
+      ],
+      [
+        "img/beaumont-finotti-4.webp",
+        "Planta de 97,09 m²"
       ]
     ],
     "units": [
       {
         "unit": "601",
         "area": "97.09",
-        "price": 790000
+        "price": 790000,
+        "typology": "Apartamento",
+        "beds": 3,
+        "suites": 1,
+        "parking": 2,
+        "outside": null
       }
     ],
     "features": "Apartamentos com varanda gourmet",

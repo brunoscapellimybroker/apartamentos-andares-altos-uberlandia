@@ -7,7 +7,18 @@ const decimal = new Intl.NumberFormat("pt-BR", {
 const list = document.querySelector("#developments");
 const dialog = document.querySelector("#unit-dialog");
 const gallery = document.querySelector("#gallery");
+const galleryJump = document.querySelector("#gallery-jump");
+const galleryTitle = document.querySelector("#gallery-title");
 const assetVersion = "?v=20261201-3";
+
+function quantity(count, singular) {
+  return count + " " + (count === 1 ? singular : singular + "s");
+}
+
+function unitDescription(unit) {
+  return unit.typology + " com " + quantity(unit.beds, "quarto") +
+    " e " + quantity(unit.suites, "suíte") + ".";
+}
 
 function mapLink(development) {
   const address = [development.address, development.neighborhood, "Uberlândia, MG"].join(", ");
@@ -51,20 +62,31 @@ function openDevelopment(development) {
   document.querySelector("#available").innerHTML = development.units.map(unit => `
     <li class="unit">
       <h4>Unidade ${unit.unit}</h4>
+      <p class="unit-description">${unitDescription(unit)}</p>
       <span class="area">${decimal.format(Number(unit.area))} m² internos</span>
+      ${unit.outside ? `<span class="area">${decimal.format(Number(unit.outside))} m² externos</span>` : ""}
+      <span class="parking">${quantity(unit.parking, "vaga")} de garagem</span>
       <strong class="price">${currency.format(unit.price)}</strong>
     </li>`).join("");
   document.querySelector("#address").textContent =
     development.address + " · " + development.neighborhood + " · Uberlândia, MG";
   document.querySelector("#map").href = mapLink(development);
+  galleryJump.textContent = "Ver imagens (" + development.photos.length + ")";
   gallery.innerHTML = development.photos.map(([path, label]) => `
     <figure>
-      <img src="${path}${assetVersion}" alt="${label} — ${development.name}" loading="lazy" decoding="async">
+      <a href="${path}${assetVersion}" target="_blank" rel="noopener" aria-label="Abrir imagem em tamanho maior · ${label}">
+        <img src="${path}${assetVersion}" alt="${label} — ${development.name}" loading="lazy" decoding="async">
+      </a>
       <figcaption>${label}</figcaption>
     </figure>`).join("");
   dialog.showModal();
   dialog.scrollTop = 0;
 }
+
+galleryJump.addEventListener("click", () => {
+  galleryTitle.focus({ preventScroll: true });
+  galleryTitle.scrollIntoView({ block: "start" });
+});
 
 list.innerHTML = [...developments]
   .sort((a, b) => a.name.localeCompare(b.name, "pt-BR"))
