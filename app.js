@@ -23,9 +23,9 @@ function renderDevelopment(development) {
     <article class="development" aria-labelledby="heading-${development.key}">
       <img class="cover cover-${development.key}" src="${photo}${assetVersion}" alt="Fachada do ${development.name}" decoding="async">
       <div class="card-content">
-        <p class="eyebrow">${development.neighborhood}</p>
+        <p class="eyebrow">Bairro: ${development.neighborhood}</p>
         <h2 id="heading-${development.key}">${development.name}</h2>
-        <p class="address">${development.address}</p>
+        <p class="address"><strong>Endereço:</strong> ${development.address}</p>
         <p class="features">${development.features}</p>
         <div class="card-bottom">
           <p class="count">${count} ${unitLabel} do 6º andar em diante</p>
